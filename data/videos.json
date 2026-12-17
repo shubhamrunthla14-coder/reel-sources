@@ -771,5 +771,67 @@
    }
   ],
   "further": []
+ },
+ {
+  "slug": "qure-ais-ai-screened-mahakumbh-x-rays-for-tb",
+  "title": "Qure.ai's AI screened Mahakumbh X-rays for TB",
+  "posted": "2026-12-17",
+  "brief": "custom#qure-ai-reel",
+  "reel_url": "",
+  "category": "Health tech",
+  "claims": [
+   {
+    "claim": "Qure.ai is an Indian healthtech company",
+    "url": "https://www.tribuneindia.com/news/business/qure-ai-hosts-high-impact-policy-roundtable-at-constitution-club-of-india-to-champion-ai-in-public-health/",
+    "source": "Qure.ai release via The Tribune"
+   },
+   {
+    "claim": "Its chest X-ray AI, qXR, went live at Maha Kumbh Mela 2025 to screen for possible signs of TB",
+    "url": "https://www.qure.ai/us/news-press-coverages/AI-Powered-TB-Screening-Supports-Public-Health-Efforts-at-Maha-Kumbh-Mela",
+    "source": "Qure.ai press release"
+   },
+   {
+    "claim": "qXR ran at the Central Hospital (Sector 2) in Prayagraj, the biggest medical facility set up for pilgrims",
+    "url": "https://www.qure.ai/us/news-press-coverages/AI-Powered-TB-Screening-Supports-Public-Health-Efforts-at-Maha-Kumbh-Mela",
+    "source": "Qure.ai press release"
+   },
+   {
+    "claim": "Every chest X-ray done there was checked for TB, whatever the reason for the X-ray",
+    "url": "https://www.qure.ai/us/news-press-coverages/AI-Powered-TB-Screening-Supports-Public-Health-Efforts-at-Maha-Kumbh-Mela",
+    "source": "Qure.ai press release"
+   },
+   {
+    "claim": "Prayagraj's Chief Medical Officer: the AI ensures every chest X-ray is screened for TB",
+    "url": "https://www.qure.ai/us/news-press-coverages/AI-Powered-TB-Screening-Supports-Public-Health-Efforts-at-Maha-Kumbh-Mela",
+    "source": "Qure.ai press release"
+   },
+   {
+    "claim": "Qure.ai's software reads X-rays and CT scans and flags early signs of lung cancer, TB and brain trauma",
+    "url": "https://time.com/collections/time100-companies-2025/7289652/qure-ai/",
+    "source": "TIME100 Most Influential Companies"
+   },
+   {
+    "claim": "Per Qure.ai, 36.22% of the X-rays were flagged abnormal, and 12% of those flagged showed presumptive signs of TB",
+    "url": "https://www.qure.ai/us/news-press-coverages/AI-Powered-TB-Screening-Supports-Public-Health-Efforts-at-Maha-Kumbh-Mela",
+    "source": "Qure.ai press release"
+   },
+   {
+    "claim": "Qure.ai says it holds more than 40 FDA-cleared findings in the US",
+    "url": "https://www.biospace.com/press-releases/qure-ai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care",
+    "source": "Qure.ai press release via BioSpace"
+   },
+   {
+    "claim": "Qure.ai says it has regulatory approvals in 92 countries",
+    "url": "https://www.tribuneindia.com/news/business/qure-ai-hosts-high-impact-policy-roundtable-at-constitution-club-of-india-to-champion-ai-in-public-health/",
+    "source": "Qure.ai release via The Tribune"
+   }
+  ],
+  "further": [
+   {
+    "label": "US FDA 510(k) database",
+    "url": "https://api.fda.gov/device/510k.json?search=applicant:qure.ai&limit=50",
+    "note": ""
+   }
+  ]
  }
 ]
