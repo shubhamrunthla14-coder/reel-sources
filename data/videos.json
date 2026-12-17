@@ -593,5 +593,92 @@
     "note": ""
    }
   ]
+ },
+ {
+  "slug": "novartis-lands-the-first-sj-grens-approval-a-market",
+  "title": "Novartis lands the first Sjögren's approval: a market with no rivals",
+  "posted": "2026-12-17",
+  "brief": "2026-12-16#3",
+  "reel_url": "",
+  "category": "Regulatory",
+  "claims": [
+   {
+    "claim": "FDA approved Khondaya (ianalumab-bdux) as first treatment of its kind in the U.S. for adults with severe Sjögren's disease, a chronic autoimmune condition",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "Disease affects an estimated 1 to 4 million Americans",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "No medicines targeting the underlying cause had been approved until now",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "Approval granted to Novartis Pharmaceuticals Corporation",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "Injection under the skin once every 4 weeks",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "Two trials vs placebo, outcomes assessed at 48 weeks",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "Trials enrolled adults with moderate to severe disease",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   },
+   {
+    "claim": "Fast Track and Breakthrough Therapy designations",
+    "url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+    "source": "US FDA press releases"
+   }
+  ],
+  "further": [
+   {
+    "label": "Two-arm Study to Assess Efficacy and Safety of Ianalumab (VAY736) in Patients With Active Sjogren's Syndrome",
+    "url": "https://clinicaltrials.gov/study/NCT05350072",
+    "note": "Trial registry"
+   },
+   {
+    "label": "Three-arm Study to Assess Efficacy and Safety of Ianalumab (VAY736) in Patients With Active Sjogren's Syndrome",
+    "url": "https://clinicaltrials.gov/study/NCT05349214",
+    "note": "Trial registry"
+   },
+   {
+    "label": "Endpoints News",
+    "url": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+    "note": "may be paywalled"
+   },
+   {
+    "label": "STAT News",
+    "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+    "note": "may be paywalled"
+   },
+   {
+    "label": "Fierce Pharma",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyanZoN2p4cVpHTE1mQW5pQVFFY2E0UUl3WHRMMjdqUmxWeHV1UXpQRWVRMDZYWUhmMmtuZW9BS0FBMGQyMjRCZVlXT1pMR1MycE5XdlVNSzNLcWR6YVRWUVdtOA?oc=5",
+    "note": "may be paywalled"
+   },
+   {
+    "label": "Fierce Pharma",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFpHZEU3bGxTUEIzU3pYcG4zTzJDM3o0UGcxcUg4MnIwdGV5Z0xaTlEzQVhhV04yRkhGVXlvdXl5TWphVXoxVlRXMm9YMnlQN0VNbDNncGNPWnEwRmZYa081Nlc0YWNUX0tTaWNGMnllZnB6NTFZaEJoMlFYcnltY1ZUUktBSHUtcGh1MlR6QmczMU1xY0Zv?oc=5",
+    "note": "may be paywalled"
+   },
+   {
+    "label": "pharmaphorum",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYTNmSDVqLV9RTHpxOVByT2h2VlpzX0VZX1pQTnczMHJFS2RaWmtYM09qWklJVEdrc1JJNGl2bm9CbHZSQV9wMG0xU2h1TG1naWxNcUhpNnptSzU2VnlTNFFQT1BteXdOaWxRb0NpUU9YdVoxREtaZXB5cExqWWtUN0FKNA?oc=5",
+    "note": "may be paywalled"
+   }
+  ]
  }
 ]
