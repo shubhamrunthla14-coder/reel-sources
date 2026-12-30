@@ -894,5 +894,169 @@
    }
   ],
   "further": []
+ },
+ {
+  "slug": "lilly-signs-up-ai-scientists-its-third-discovery-deal",
+  "title": "Lilly signs up AI scientists: its third discovery deal in two weeks",
+  "posted": "2026-12-30",
+  "brief": "custom#edison-lilly",
+  "reel_url": "",
+  "category": "Funding & M&A",
+  "claims": [
+   {
+    "claim": "Lilly–Edison multi-year collaboration to build AI agents for molecule discovery",
+    "url": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html",
+    "source": "Edison Scientific press release (Business Wire, via Yahoo Finance)"
+   },
+   {
+    "claim": "Announced 17 December 2026",
+    "url": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html",
+    "source": "Edison Scientific press release (Business Wire, via Yahoo Finance)"
+   },
+   {
+    "claim": "Third discovery-tech deal in about two weeks",
+    "url": "https://theinference.org/article/lilly-pays-peptidream-65-million-upfront-and-signs-edison-in-two-more-december-discovery-deals",
+    "source": "The Inference"
+   },
+   {
+    "claim": "Financial terms not disclosed",
+    "url": "https://theinference.org/article/lilly-pays-peptidream-65-million-upfront-and-signs-edison-in-two-more-december-discovery-deals",
+    "source": "The Inference"
+   },
+   {
+    "claim": "Edison spun out of FutureHouse in 2025, backed by $70M",
+    "url": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html",
+    "source": "Edison Scientific press release (Business Wire, via Yahoo Finance)"
+   },
+   {
+    "claim": "Kosmos is Edison's collaborative AI scientist",
+    "url": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html",
+    "source": "Edison Scientific press release (Business Wire, via Yahoo Finance)"
+   },
+   {
+    "claim": "Same day: $65M upfront to PeptiDream to expand a peptide partnership",
+    "url": "https://theinference.org/article/lilly-pays-peptidream-65-million-upfront-and-signs-edison-in-two-more-december-discovery-deals",
+    "source": "The Inference"
+   },
+   {
+    "claim": "Biolojic Design deal 17 days earlier, milestones may exceed $1B",
+    "url": "https://theinference.org/article/lilly-pays-peptidream-65-million-upfront-and-signs-edison-in-two-more-december-discovery-deals",
+    "source": "The Inference"
+   },
+   {
+    "claim": "Plan to build benchmarks for frontier models on research-critical tasks",
+    "url": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html",
+    "source": "Edison Scientific press release (Business Wire, via Yahoo Finance)"
+   },
+   {
+    "claim": "PeptiDream shares rose 12.13%",
+    "url": "https://theinference.org/article/lilly-pays-peptidream-65-million-upfront-and-signs-edison-in-two-more-december-discovery-deals",
+    "source": "The Inference"
+   },
+   {
+    "claim": "No AI-designed small molecule has gone through trials to FDA approval yet",
+    "url": "https://theinference.org/article/lilly-pays-peptidream-65-million-upfront-and-signs-edison-in-two-more-december-discovery-deals",
+    "source": "The Inference"
+   }
+  ],
+  "further": [
+   {
+    "label": "Edison Scientific: collaboration with Lilly (Business Wire)",
+    "url": "https://www.businesswire.com/news/home/20261217283696/en/Edison-Scientific-Announces-Collaboration-with-Lilly-to-Accelerate-Discovery-and-Development-of-New-Medicines",
+    "note": "Press release"
+   }
+  ]
+ },
+ {
+  "slug": "novos-glemway-wins-fda-nod",
+  "title": "Novo's Glemway wins FDA nod, but price is the pitch",
+  "posted": "2026-12-30",
+  "brief": "2026-12-19#1",
+  "reel_url": "",
+  "category": "Regulatory",
+  "claims": [
+   {
+    "claim": "FDA approved Glemway",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Glemway is once-weekly injectable",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Semaglutide is the ingredient in Wegovy; cagrilintide not previously approved",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Self-pay offers start at $149 first fill, then $299",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Zepbound starts at $299 a month for self-pay",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Telehealth availability late December",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+    "source": "Novo Nordisk press release (PR Newswire)"
+   },
+   {
+    "claim": "Wider rollout early January via Novocare, Amazon Pharmacy, CVS, Costco",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+    "source": "Novo Nordisk press release (PR Newswire)"
+   },
+   {
+    "claim": "Coverage and savings details due in early January",
+    "url": "https://www.prnewswire.com/news-releases/fda-approves-novos-glemway-the-first-combination-glp-1-ra-and-amylin-analog-treatment-for-adults-with-obesity-302971286.html",
+    "source": "Novo Nordisk press release (PR Newswire)"
+   },
+   {
+    "claim": "Lilly Zepbound sales $14.4B in first nine months of 2026, up 56%",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Glemway fell short of Zepbound in Novo's own head-to-head Phase 3 test (per William Blair analyst Andy Hsieh)",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Hsieh sees no significant market opportunity and expects Zepbound to retain leadership",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Retatrutide designed to hit three metabolic targets, in Phase 3",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Leerink projects retatrutide could reach about $15B in 2032 if approved",
+    "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+    "source": "MedCity News"
+   },
+   {
+    "claim": "Novo hopes a lower price will help it gain market share",
+    "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+    "source": "BioPharma Dive"
+   }
+  ],
+  "further": [
+   {
+    "label": "Express Pharma",
+    "url": "https://www.expresspharma.in/us-fda-approves-novo-nordisks-glemway-for-long-term-weight-management/",
+    "note": ""
+   },
+   {
+    "label": "Pharmaceutical Technology",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcFUzNXNmaU82Zzl6Rzl2X2p3dC0tMjRqV05IRERlRUpEck1QSEpQZ0plRVZnZ1lyVm05T3Y5MnQ0dGJsOFhJcjN4TVJhQmtrNktNVF9NUlpVSzQ3VlczUWdVLXhERXIxbkpfSWlWSC1EMDJZMEZzdkMwRWJlWlFYcmx3OFdERVk2ZTIyMDVmUnN4bzR4b2c?oc=5",
+    "note": "may be paywalled"
+   }
+  ]
  }
 ]
