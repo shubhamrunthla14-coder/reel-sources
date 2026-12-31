@@ -1058,5 +1058,102 @@
     "note": "may be paywalled"
    }
   ]
+ },
+ {
+  "slug": "enveda-three-months-of-fda-paperwork-drafted-by-ai",
+  "title": "Enveda: three months of FDA paperwork, drafted by AI in four hours",
+  "posted": "2026-12-31",
+  "brief": "custom#enveda-anthropic",
+  "reel_url": "",
+  "category": "Health tech",
+  "claims": [
+   {
+    "claim": "First draft in four hours vs about three months by hand; neither includes expert review",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Enveda used Claude to draft significant portions of an IND application",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "CEO Viswa Colluru spoke to Endpoints, which calls it rare for a biotech to admit AI helped write part of a key filing",
+    "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+    "source": "Endpoints News (may be paywalled)"
+   },
+   {
+    "claim": "Viswa Colluru is Enveda's founder and CEO",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Enveda uses AI to translate nature's chemistry into medicines",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "17 drug candidates since 2019, three in clinical trials",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Draft judged comparable to professional medical writers",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Investigator's Brochure submitted to FDA after one minor fix",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Teams review thousands of pages of records",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Tested on 1,061 pages of batch records",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Review time cut 89%, from almost 26 hours to under three",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Found all 11 issues humans found",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Plus seven more, resolved before batch release",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "Internal evaluation",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   },
+   {
+    "claim": "People approved every finding and draft; AI never wrote to a regulated record",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-10-27-enveda-collaborates-with-anthropic-to-accelerate-drug-development",
+    "source": "Enveda press release (Business Wire, via FinancialContent)"
+   }
+  ],
+  "further": [
+   {
+    "label": "Enveda collaborates with Anthropic to accelerate drug development (Business Wire)",
+    "url": "https://www.businesswire.com/news/home/20261027361937/en/",
+    "note": "Press release"
+   },
+   {
+    "label": "Enveda: CMC Document Processor",
+    "url": "https://enveda.com/cmc-document-processor/",
+    "note": ""
+   }
+  ]
  }
 ]
